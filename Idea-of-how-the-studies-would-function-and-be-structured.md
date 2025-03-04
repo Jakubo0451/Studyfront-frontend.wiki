@@ -32,7 +32,7 @@ This is just my idea of how the studies can function and be structured.
         "placeholder": "Write your answer here..."
       },
       "Q2": {
-        "questionType": "yes/no",
+        "questionType": "yes-no",
         "questionTitle": "Do you exercise regularly?",
         "choices": ["Yes", "No"]
       }
