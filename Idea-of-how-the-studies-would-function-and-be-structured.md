@@ -9,33 +9,45 @@ This is just my idea of how the studies can function and be structured.
   "studies": [
     {
       "id": 1,
-      "Q1": {
-        "questionType": "multiple-choice",
-        "questionTitle": "What is your preferred mode of transportation?",
-        "choices": ["Car", "Bicycle", "Public Transport", "Walking"]
-      },
-      "Q2": {
-        "questionType": "scale rating",
-        "questionTitle": "How satisfied are you with your current job?",
-        "scale": {
-          "min": 1,
-          "max": 5,
-          "labels": ["Very Dissatisfied", "Dissatisfied", "Neutral", "Satisfied", "Very Satisfied"]
+      "title": "Transportation and Job Satisfaction",
+      "description": "This study aims to understand commuting preferences and job satisfaction levels.",
+      "questions": [
+        {
+          "id": 1,
+          "questionType": "multiple choice",
+          "questionTitle": "What is your preferred mode of transportation?",
+          "choices": ["Car", "Bicycle", "Public Transport", "Walking"]
+        },
+        {
+          "id": 2,
+          "questionType": "scale rating",
+          "questionTitle": "How satisfied are you with your current job?",
+          "scale": {
+            "min": 1,
+            "max": 5,
+            "labels": ["Very Dissatisfied", "Dissatisfied", "Neutral", "Satisfied", "Very Satisfied"]
+          }
         }
-      }
+      ]
     },
     {
       "id": 2,
-      "Q1": {
-        "questionType": "open-ended",
-        "questionTitle": "What do you think can be improved in our services?",
-        "placeholder": "Write your answer here..."
-      },
-      "Q2": {
-        "questionType": "yes-no",
-        "questionTitle": "Do you exercise regularly?",
-        "choices": ["Yes", "No"]
-      }
+      "title": "Health and Lifestyle",
+      "description": "This study explores participants' health habits and service satisfaction.",
+      "questions": [
+        {
+          "id": 1,
+          "questionType": "open-ended",
+          "questionTitle": "What do you think can be improved in our services?",
+          "placeholder": "Write your answer here..."
+        },
+        {
+          "id": 2,
+          "questionType": "yes/no",
+          "questionTitle": "Do you exercise regularly?",
+          "choices": ["Yes", "No"]
+        }
+      ]
     }
   ]
 }
