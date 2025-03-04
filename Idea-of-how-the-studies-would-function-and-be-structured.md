@@ -14,13 +14,13 @@ This is just my idea of how the studies can function and be structured.
       "questions": [
         {
           "id": 1,
-          "questionType": "multiple choice",
+          "questionType": "multiple-choice",
           "questionTitle": "What is your preferred mode of transportation?",
           "choices": ["Car", "Bicycle", "Public Transport", "Walking"]
         },
         {
           "id": 2,
-          "questionType": "scale rating",
+          "questionType": "scale-rating",
           "questionTitle": "How satisfied are you with your current job?",
           "scale": {
             "min": 1,
